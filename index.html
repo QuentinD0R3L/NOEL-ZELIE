@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0d1530">
+  <title>Pour Zélie ✨</title>
+  <link rel="stylesheet" href="style.css?v=13">
+  <script src="script.js?v=13" defer></script>
+</head>
+<body>
+  <main class="page" id="page-accueil">
+    <p class="grande-icone" aria-hidden="true">🎄</p>
+    <h1></h1>
+    <p>bon, y'a un petit truc en plus</p>
+    <button class="bouton" type="button" data-page="lettre">ouvrir</button>
+    <p class="petit">(mets le son)</p>
+  </main>
+
+  <main class="page" id="page-lettre" hidden>
+    <h1>Une lettre pour toi</h1>
+    <button class="enveloppe" type="button" data-ouvrir="texte-lettre">
+      <span aria-hidden="true">💌</span>
+      Touches pour l'ouvrir
+    </button>
+    <div id="texte-lettre" class="cache">
+      <article class="papier">
+        <p>Zélie,</p>
+        <p></p>
+        <p>J'ai pioché ton prénom et j'avais pas envie de faire un cadeau au hasard. J'espère que le tableau te plaît.</p>
+        <p>Joyeux Noël :)</p>
+        <p class="signature"></p>
+      </article>
+      <button class="bouton" type="button" data-page="souvenir1">La suite →</button>
+    </div>
+  </main>
+
+  <main class="page" id="page-souvenir1" hidden>
+    <h1></h1>
+    <figure class="photo">
+      <img src="photos/photo1.jpg" alt="Photo 1">
+      <figcaption>Malheureusement, je peux pas t'offrir le cadavre de Mme Mouket sous le sapin comme tu l'avais demandé mais bon ...</figcaption>
+    </figure>
+    <button class="bouton" type="button" data-page="souvenir2">la suite →</button>
+  </main>
+
+  <main class="page" id="page-souvenir2" hidden>
+    <div class="postit">
+      <span class="coin" aria-hidden="true">☕</span>
+      <p></p>
+      <p>Je te remercie pour tout les moments passés ensemble jusqu'ici.</p>
+
+    </div>
+    <button class="bouton" type="button" data-page="cadeau">dernière chose →</button>
+  </main>
+
+  <main class="page" id="page-cadeau" hidden>
+    <h1></h1>
+    <p></p>
+    <div class="gratter">
+      <figure class="secret">
+        <img src="photos/photo2.jpg" alt="Photo finale">
+        <figcaption>j'étais vraiment content de tomber sur toi. J'ESPERE QU'AU MOINS CETTE FOIS CI TU T'EN SOUVIENDRAS !!!</figcaption>
+        <figcaption>Joyeux Noël 😘</figcaption>
+      </figure>
+      <canvas id="couche"></canvas>
+    </div>
+    
+  </main>
+</body>
+</html>

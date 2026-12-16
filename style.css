@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap");
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #1b2440; }
+body { min-height: 100vh; color: #fff8ec; font-family: "Gochi Hand", "Comic Sans MS", cursive; font-size: 1.25rem; line-height: 1.6; overflow-x: hidden; }
+
+.page { position: relative; z-index: 1; min-height: 100vh; min-height: 100dvh; max-width: 480px; margin: 0 auto; padding: 48px 24px 96px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; text-align: center; animation: apparition .8s ease both; }
+.page[hidden] { display: none; }
+
+h1 { color: #f2cd84; font-size: 2.2rem; font-weight: normal; line-height: 1.2; transform: rotate(-2deg); }
+h2 { color: #b8323f; font-size: 1.5rem; font-weight: normal; }
+.grande-icone { font-size: 4.5rem; animation: flotte 3s ease-in-out infinite; }
+.petit { font-size: .9rem; opacity: .7; }
+
+button { font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.bouton { padding: 14px 30px; border: 0; border-radius: 14px 18px 12px 20px; background: #f2cd84; color: #0d1530; box-shadow: 3px 4px 0 rgba(0,0,0,.35); transform: rotate(1deg); }
+.bouton:active { transform: scale(.95); }
+
+/* Enveloppe */
+.enveloppe { display: flex; flex-direction: column; align-items: center; gap: 12px; background: none; border: 0; color: #fff8ec; }
+.enveloppe span { font-size: 6rem; animation: flotte 2.5s ease-in-out infinite; }
+.cache { display: none; }
+.visible { display: flex; flex-direction: column; align-items: center; gap: 24px; width: 100%; animation: apparition .9s ease both; }
+
+/* Lettre */
+.papier { position: relative; width: 100%; padding: 30px 24px; background: repeating-linear-gradient(#fff8ec 0 31px, #d9dfea 31px 32px); color: #3a2c28; line-height: 32px; text-align: left; box-shadow: 0 18px 40px rgba(0,0,0,.4); transform: rotate(-1.2deg); }
+.papier::before { content: ""; position: absolute; top: -13px; left: 38%; width: 90px; height: 26px; background: rgba(242,205,132,.75); transform: rotate(4deg); }
+.papier p + p, .papier h2 + p { margin-top: 32px; }
+.papier .signature { text-align: right; }
+.papier.centre { text-align: center; }
+
+/* Photo avec texte en dessous */
+.photo { width: 100%; max-width: 300px; padding: 12px 12px 10px; background: #fff8ec; color: #3a2c28; box-shadow: 0 14px 32px rgba(0,0,0,.4); transform: rotate(-2deg); }
+.photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #d9dfea; }
+.photo figcaption { padding-top: 8px; }
+
+/* Carte à gratter */
+.gratter { position: relative; width: 100%; max-width: 300px; box-shadow: 0 14px 32px rgba(0,0,0,.4); transform: rotate(-1.5deg); }
+.secret { padding: 12px 12px 10px; background: #fff8ec; color: #3a2c28; }
+.secret img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #d9dfea; }
+.secret figcaption { padding-top: 8px; }
+#couche { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; transition: opacity .8s; }
+#couche.fini { opacity: 0; pointer-events: none; }
+
+/* Bouton musique */
+.son { position: fixed; right: 16px; bottom: 16px; z-index: 3; width: 52px; height: 52px; border-radius: 50%; border: 1px solid #f2cd84; background: #0d1530; font-size: 1.4rem; }
+
+/* Neige et confettis */
+.flocon, .confetti { position: fixed; top: -20px; pointer-events: none; animation: chute linear forwards; }
+.flocon { z-index: 0; color: #fff; }
+.confetti { z-index: 2; width: 9px; height: 14px; }
+
+@keyframes chute { to { transform: translate(30px, 110vh) rotate(540deg); } }
+@keyframes apparition { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+@keyframes flotte { 50% { transform: translateY(-10px); } }
+
+/* Post-it */
+.postit { margin-top: 20px; position: relative; width: 100%; max-width: 280px; padding: 38px 24px 24px; background: #ffe98a; color: #3a2c28; text-align: left; box-shadow: 4px 8px 18px rgba(0,0,0,.4); transform: rotate(-3deg); }
+.postit::before { content: ""; position: absolute; top: -12px; left: 50%; width: 90px; height: 26px; margin-left: -45px; background: rgba(255,255,255,.45); transform: rotate(3deg); }
+.postit .signature { margin-top: 14px; text-align: right; }
+.postit .coin { position: absolute; right: -16px; top: -26px; font-size: 3.2rem; transform: rotate(12deg); }s
